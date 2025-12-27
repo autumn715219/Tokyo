@@ -1,0 +1,53 @@
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+body {
+  background-color: #fafaf9;
+  -webkit-tap-highlight-color: transparent;
+  overscroll-behavior-y: none;
+}
+.safe-bottom {
+  padding-bottom: env(safe-area-inset-bottom, 20px);
+}
+.safe-top {
+  padding-top: env(safe-area-inset-top, 20px);
+}
+#map {
+  height: 100%;
+  width: 100%;
+  z-index: 1;
+}
+.leaflet-bottom.leaflet-right {
+  display: none !important;
+}
+.user-location-marker {
+  background-color: #2dd4bf;
+  border: 2px solid white;
+  border-radius: 50%;
+  box-shadow: 0 0 0 4px rgba(45, 212, 191, 0.4);
+}
+/* Custom Checkbox */
+.custom-checkbox input:checked + div {
+  background-color: #2dd4bf;
+  border-color: #2dd4bf;
+}
+.custom-checkbox input:checked + div svg {
+  display: block;
+}
+/* Notes Animation */
+.notes-enter-active,
+.notes-leave-active {
+  transition: all 0.3s ease;
+  max-height: 500px;
+  overflow: hidden;
+}
+.notes-enter-from,
+.notes-leave-to {
+  max-height: 0;
+  opacity: 0;
+  margin-top: 0;
+}
